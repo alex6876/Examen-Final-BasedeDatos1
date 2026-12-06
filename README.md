@@ -79,3 +79,43 @@ Contar con un script SQL completo, ordenado y documentado que sirva tanto para l
 <img width="638" height="96" alt="Captura de pantalla 2026-12-06 171603" src="https://github.com/user-attachments/assets/44a9d84f-6968-485f-844f-b55bf774274b" />
 <img width="488" height="130" alt="Captura de pantalla 2026-12-06 171551" src="https://github.com/user-attachments/assets/341db5c0-bf59-4a7a-97c7-6bafd6406d8b" />
 <img width="380" height="131" alt="Captura de pantalla 2026-12-06 171541" src="https://github.com/user-attachments/assets/cde8e5d7-05aa-4fac-8c8f-978c45c3f8a9" />
+
+
+
+
+# Diseño Conceptual, Modelo Relacional y Normalización (3FN) — Sistema Comercial
+
+Este repositorio contiene los tres diagramas centrales de la etapa de diseño de bases de datos para un **sistema de gestión comercial** (administración de categorías, productos, proveedores, acuerdos producto-proveedor, compras, detalles de compra, clientes, ventas y detalles de venta), elaborados en **draw.io (diagrams.net)**[cite: 30, 31].
+
+---
+
+## De Qué Consiste el Trabajo
+
+El trabajo abarca la transición completa desde el modelado conceptual hasta la validación lógica del esquema antes de su implementación en SQL:
+
+* **Modelo Entidad-Relación (`Modelo-Entidad-Relacional.drawio.jpg`):** Representa el dominio de negocio en **notación de Chen**, identificando las entidades principales (`Categoria`, `Producto`, `Proveedor`, `Producto_Proveedor`, `Compra`, `Detalle_Compra`, `Cliente`, `Venta` y `Detalle_Venta`), sus atributos con claves primarias (`PK`) y claves foráneas (`FK`) señaladas, y las relaciones con sus cardinalidades (`1:N` y `N:1`)[cite: 30].
+* **Modelo Relacional (`Modelo-Relacional.drawio_3.png`):** Traduce el modelo conceptual a **9 tablas relacionales**, especificando el nombre de cada tabla, sus columnas, las claves primarias (`PK`), las claves foráneas (`FK`) y las líneas de integridad referencial con notación pata de gallo que conectan cada relación padre-hijo[cite: 31].
+* **Proceso de Normalización (`Modelo Normalizacion.drawio_2.jpg`):** Documenta paso a paso la depuración estructural de los datos desde la **Forma No Normalizada (0FN)** hasta la **Tercera Forma Normal (3FN)**:
+  * **1FN (Primera Forma Normal):** Eliminación de grupos repetitivos y atributos compuestos, asegurando valores atómicos por celda.
+  * **2FN (Segunda Forma Normal):** Eliminación de dependencias parciales respecto de claves compuestas (como en la relación entre productos y proveedores).
+  * **3FN (Tercera Forma Normal):** Eliminación de dependencias transitivas entre atributos no clave, verificando que las tablas resultantes coincidan exactamente con el modelo relacional final.
+
+---
+
+## Herramientas y Conceptos Aplicados
+
+* **Herramienta de diagramación:** **draw.io (diagrams.net)** para la construcción de los diagramas conceptuales, lógicos y de tablas de normalización.
+* **Fundamentos teóricos:** Modelado Entidad-Relación (notación de Chen), transformación al modelo relacional, integridad referencial (`PK` / `FK`) y teoría de normalización hasta **3FN**.
+
+---
+
+## Objetivo del Repositorio
+
+Servir como documentación visual y respaldo técnico del diseño de la base de datos comercial, garantizando una estructura libre de redundancias e inconsistencias antes de ejecutar los scripts de creación y consulta en el SGBD.
+
+
+<img width="2602" height="793" alt="Modelo-Entidad-Relacional drawio" src="https://github.com/user-attachments/assets/e96ac060-2e57-4ab5-878c-b8c08920104a" />
+
+<img width="1119" height="682" alt="Modelo-Relacional drawio" src="https://github.com/user-attachments/assets/3f7e1266-fbf8-4179-9f19-8bfcd5a8676d" />
+
+<img width="8797" height="1706" alt="Modelo Normalizacion drawio" src="https://github.com/user-attachments/assets/090935f6-3596-4953-a24f-87efccb72850" />
