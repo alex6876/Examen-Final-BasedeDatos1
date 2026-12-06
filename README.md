@@ -73,3 +73,9 @@ Incluye 5 sentencias pensadas para provocar rechazo en el SGBD al ejecutarse tra
 ## Objetivo del Repositorio
 
 Contar con un script SQL completo, ordenado y documentado que sirva tanto para la entrega práctica de la materia como para probar y verificar en un motor relacional el funcionamiento de un modelo comercial normalizado en **3FN**[cite: 20, 21, 22].
+
+
+
+<img width="638" height="96" alt="Captura de pantalla 2026-12-06 171603" src="https://github.com/user-attachments/assets/44a9d84f-6968-485f-844f-b55bf774274b" />
+<img width="488" height="130" alt="Captura de pantalla 2026-12-06 171551" src="https://github.com/user-attachments/assets/341db5c0-bf59-4a7a-97c7-6bafd6406d8b" />
+<img width="380" height="131" alt="Captura de pantalla 2026-12-06 171541" src="https://github.com/user-attachments/assets/cde8e5d7-05aa-4fac-8c8f-978c45c3f8a9" />
