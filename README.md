@@ -109,10 +109,6 @@ El trabajo abarca la transición completa desde el modelado conceptual hasta la 
 
 ---
 
-## Objetivo del Repositorio
-
-Servir como documentación visual y respaldo técnico del diseño de la base de datos comercial, garantizando una estructura libre de redundancias e inconsistencias antes de ejecutar los scripts de creación y consulta en el SGBD.
-
 
 <img width="2602" height="793" alt="Modelo-Entidad-Relacional drawio" src="https://github.com/user-attachments/assets/e96ac060-2e57-4ab5-878c-b8c08920104a" />
 
